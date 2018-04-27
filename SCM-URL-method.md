@@ -9,7 +9,13 @@ It's expected that the client will match the behavior of the Galaxy server proce
 - ANSIBLE_GALAXY_CONTENT_PATH is not set in the environment, and therefore content is installed under the default path of `~/.ansible/content/` is being used.
 - The target install directory is reset or cleared between each example. The expected results given with each example do not include a cumulative result of all prior examples.
 
-## Example 1 - Install all content
+## Conventions
+
+- If you see `...`, it's meant as a continuation. It's used to indicate that a seemingly obvious pattern repeats, and there's no need to write each iteration of the pattern. 
+
+## Examples
+
+## Install all content
 
 ### Command
 ```
@@ -78,7 +84,7 @@ ansible-galaxy install git+https://github.com/atestuseraccount/galaxy-test-role.
                 linear.py
 ```
 
-## Example 2 - Install all roles
+## Install all roles
 
 ### Command
 ```
@@ -105,7 +111,7 @@ ansible-galaxy install -t role git+https://github.com/atestuseraccount/galaxy-te
         ...
         test-role-d/
 
-## Example 3 - Install all modules
+## Install all modules
 
 ### Command
 ```
@@ -143,14 +149,14 @@ ansible-galaxy install -t module git+https://github.com/atestuseraccount/galaxy-
                 postgresql_user.py
 ```
 
-## Example 4 - Install all strategy plugins
+## Install all specific plugin type
 
 ### Command
 ```
 ansible-galaxy install -t strategy_plugin git+https://github.com/atestuseraccount/galaxy-test-role.git
 ```
 
-#### Note: This doc only shows an example for `strategy_plugin`; however, the expectation is that all plugin types are supported. Similar tests should work for the following: action_plugin, cache_plugin, callback_plugin, cliconf_plugin, connection_plugin, filter_plugin, inventory_plugin, lookup_plugin, netconf_plugin, shell_plugin, terminal_plugin, test_plugin, vars_plugin.
+**Note**: This doc only shows an example for `strategy_plugin`; however, the expectation is that all plugin types are supported. Similar tests should work for the following `-t` options: action_plugin, cache_plugin, callback_plugin, cliconf_plugin, connection_plugin, filter_plugin, inventory_plugin, lookup_plugin, netconf_plugin, shell_plugin, terminal_plugin, test_plugin, vars_plugin.
 
 ### Expected Results
 ```
@@ -160,4 +166,51 @@ ansible-galaxy install -t strategy_plugin git+https://github.com/atestuseraccoun
         debug.py
         free.py
         linear.py
+```
+
+## Install all module_utils
+
+### Command
+```
+ansible-galaxy install -t module_utils git+https://github.com/atestuseraccount/galaxy-test-role.git
+```
+
+### Expected Results
+```
+~/.ansible/content/
+    module_utils/
+        k8s/
+            common.py
+            helper.py
+            inventory.py
+            lookup.py
+            raw.py
+            scale.py
+```
+
+## Install a specific role
+
+### Command
+```
+ansible-galaxy install -t strategy_plugin git+https://github.com/atestuseraccount/galaxy-test-role.git,name=ansible-test-role-1
+```
+
+### Expected Results
+
+```
+~/.ansible/content/
+    roles/
+        ansible-test-role-1/
+            defautls/
+                main.yml
+            handlers/
+                main.yml
+            meta/
+                main.yml
+            tasks/
+                main.yml
+            tests/
+                main.yml
+            vars/
+                mina.yml
 ```
