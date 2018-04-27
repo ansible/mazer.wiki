@@ -1,5 +1,3 @@
-# Install from default source paths, using SCM+URL method
-
 ## Summary
 
 Examples are based on [atestuseraccount/galaxy-test-role](https://github.com/atestuseraccount/galaxy-test-role), which contains the subdirectories: library, strategy_plugin, module_utils, and roles. Each of these subdirectories represents a default location content. In other words, the Galaxy server import process will automatically look for these subfolders, and extract and categorize the content each contains.
