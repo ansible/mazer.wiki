@@ -2,5 +2,5 @@
 
 ## Table of Contents
 * Test Cases
-    * Intall
+    * [Intall](Install-Test-Cases)
        * SCM+URL
