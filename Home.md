@@ -2,5 +2,5 @@
 
 ## Table of Contents
 * Test Cases
-    * [Intall](Install-Test-Cases)
-       * [Legacy Roles](Roles)
+    * [Role Install](Install-Test-Cases)
+       * [Legacy Roles](Legacy-Roles)
