@@ -30,13 +30,13 @@ ansible-galaxy install git+https://github.com/geerlingguy/ansible-role-awx.git
 
 #### Expected Result
 
-- The above commands should install the latest version of the role in the content path, as pictured below.
+- The latest version of the role is installed in the content path, as pictured below.
 
-- The name of the subdirectory containing the installed role should match the Galaxy name; in this case, *geerlingguy.awx*
+- The name of the subdirectory containing the installed role matches the Galaxy name; in this case, *geerlingguy.awx*
 
-- The path to the installed role should be `~/.ansible/content/roles/geerlingguy.awx`.
+- The path to the installed role is `~/.ansible/content/roles/geerlingguy.awx`.
 
-- The contents of *~/.ansible/content/roles/.galaxy_install_role* should reflect that the latest version of the role, version 1.2.0 at the time of this writing, is installed.
+- The contents of *~/.ansible/content/roles/.galaxy_install_role* reflects that the latest version of the role, version 1.2.0 at the time of this writing, is installed.
 
 ```
 ~/.ansible/content/
@@ -93,13 +93,13 @@ ansible-galaxy install git+https://github.com/geerlingguy/ansible-role-awx.git,v
 
 #### Expected Result
 
-- The above commands should install version 1.0.0 of the role in the content path, as pictured below.
+- Version 1.0.0 of the role is installed in the content path, as pictured below.
 
-- The subdirectory name containing the installed role should follow the Galaxy server convention for legacy roles. Start with the repository name, remove any leading *ansible-* and *role-*, and prepend the SCM namespace + '.' The resulting name should be *geerlingguy.awx* 
+- The subdirectory name containing the installed role folloes the Galaxy server convention for legacy roles. Start with the repository name, remove any leading *ansible-* and *role-*, and prepend the SCM namespace + '.' The resulting name is *geerlingguy.awx* 
 
-- The path to the installed role should be `~/.ansible/content/roles/geerlingguy.awx`.
+- The path to the installed role is `~/.ansible/content/roles/geerlingguy.awx`.
 
-- The contents of *~/.ansible/content/roles/.galaxy_install_role* should reflect that version 1.0.0 of the role is installed.
+- The contents of *~/.ansible/content/roles/.galaxy_install_role* reflects that version 1.0.0 of the role is installed.
 
 ```
 ~/.ansible/content/
