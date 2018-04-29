@@ -121,17 +121,17 @@ ansible-galaxy install -t role atestuseraccount.galaxy-test-role,0.0.1
 ```
 
 ```
-ansible-galaxy install -r role atestuseraccount.galaxy-test-role,version=0.0.1
+ansible-galaxy install -t role atestuseraccount.galaxy-test-role,version=0.0.1
 ```
 
 Using the SCM+URL convention, the version can be passed using the following two methods:
 
 ```
-ansible-galaxy install git+https://github.com/atestuseraccount/galaxy-test-role.git,0.0.1
+ansible-galaxy install -t role git+https://github.com/atestuseraccount/galaxy-test-role.git,0.0.1
 ```
 
 ```
-ansible-galaxy install git+https://github.com/atestuseraccount/galaxy-test-role.git,version=0.0.1
+ansible-galaxy install -t role git+https://github.com/atestuseraccount/galaxy-test-role.git,version=0.0.1
 ```
 
 #### Expected Result
