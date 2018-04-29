@@ -29,13 +29,13 @@ ansible-galaxy install -t module git+https://github.com/atestuseraccount/galaxy-
 
 ### Expected Results
 
-- All modules for the latest version of the repository are installed, as pictured below.
+- All modules found in the repository tag *1.0.0* are installed, as pictured below.
 
 - The name of the subdirectory containing the installed modules matches the Galaxy name; in this case, *atestuseraccount.galaxy-test-role*
 
 - The path to the installed modules is `~/.ansible/content/library/atestuseraccount.galaxy-test-role`.
 
-- The contents of *~/.ansible/content/library/.galaxy_install_info* reflects that the latest version of the modules, version 1.0.0 at the time of this writing, is installed.
+- The contents of *~/.ansible/content/library/.galaxy_install_info* contains an entry for each module, and the version of each is set to *1.0.0*
 
 ```
 ~/.ansible/content/
