@@ -9,7 +9,9 @@ In this scenario, the repository contains multiple content types, including seve
 - Neither *roles_path* nor *galaxy_content_path* is set in `ansible.cfg`
 - Based on the above settings, roles will be installed to the default content path of `~/.ansible/content`.
 - Before each command is executed, the *roles* subdirectory within the content path is empty.
-- Version is an SCM tag at the repository level.
+- A version is an SCM tag on the repository
+- Modules are found in the root level `library` directory of the source repository
+- The repository does not contain an `ansible-galaxy.yml` metadata file
 
 ## Install the latest version of all roles
 
