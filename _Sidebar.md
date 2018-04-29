@@ -1,5 +1,5 @@
 * [Home](Home)
     * Install Use Cases
         * [Role Install](Role-Install-Test-Cases)
-            * [Legacy Roles](Legacy-Roles)
-            * [Multicontent Repository](Multicontent-Repository)
+            * [Traditional Roles](Traditional-Roles)
+            * [From a Multicontent Repository](From-a-Multicontent-Repository)
