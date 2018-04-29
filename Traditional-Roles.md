@@ -36,7 +36,7 @@ ansible-galaxy install git+https://github.com/geerlingguy/ansible-role-awx.git
 
 - The path to the installed role is `~/.ansible/content/roles/geerlingguy.awx`.
 
-- The contents of *~/.ansible/content/roles/.galaxy_install_role* reflects that the latest version of the role, version 1.2.0 at the time of this writing, is installed.
+- The contents of *~/.ansible/content/roles/.galaxy_install_info* reflects that the latest version of the role, version 1.2.0 at the time of this writing, is installed.
 
 ```
 ~/.ansible/content/
@@ -99,7 +99,7 @@ ansible-galaxy install git+https://github.com/geerlingguy/ansible-role-awx.git,v
 
 - The path to the installed role is `~/.ansible/content/roles/geerlingguy.awx`.
 
-- The contents of *~/.ansible/content/roles/.galaxy_install_role* reflects that version 1.0.0 of the role is installed.
+- The contents of *~/.ansible/content/roles/.galaxy_install_info* reflects that version 1.0.0 of the role is installed.
 
 ```
 ~/.ansible/content/
