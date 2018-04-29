@@ -15,13 +15,13 @@ In this scenario, the repository contains multiple content types, including seve
 
 ### Command
 
-The following uses the Galaxy name to install all modules from the repository:
+The following command uses the Galaxy name to install the latest version of all modules:
 
 ```
 ansible-galaxy install -t module atestuseraccount.galaxy-test-role
 ```
 
-In the next command, the SCM+URL convention is used to install all modules contained in the repository:
+The following command uses the SCM+URL convention to install the latest version of all modules:
 
 ```
 ansible-galaxy install -t module git+https://github.com/atestuseraccount/galaxy-test-role.git
@@ -66,4 +66,37 @@ ansible-galaxy install -t module git+https://github.com/atestuseraccount/galaxy-
                 postgresql_privs.py
                 postgresql_schema.py
                 postgresql_user.py
+```
+
+## Install a single module
+
+### Command
+
+The following command uses the Galaxy name to install the latest version of a single module:
+
+```
+ansible-galaxy install -t module atestuseraccount.galaxy-test-role.elasticsearch_plugin.py
+```
+
+The following command uses the SCM+URL convention to install a specific modules:
+
+```
+ansible-galaxy install -t module git+https://github.com/atestuseraccount/galaxy-test-role.git,name=elasticsearch_plugin.py
+```
+
+### Expected Results
+
+- The version of the module found in the repository tag *1.0.0* is installed, as pictured below.
+
+- The name of the subdirectory containing the installed module matches the Galaxy name; in this case, *atestuseraccount.galaxy-test-role*
+
+- The path to the installed modules is `~/.ansible/content/library/atestuseraccount.galaxy-test-role/elasticsearch_plugin.py`.
+
+- The contents of *~/.ansible/content/library/.galaxy_install_info* contains an entry for the single module, with a version of *1.0.0*
+
+```
+~/.ansible/content/
+    library/
+        .galaxy_install_info
+        elasticsearch_plugin.py
 ```
