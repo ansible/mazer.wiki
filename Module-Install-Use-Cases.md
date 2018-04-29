@@ -13,7 +13,7 @@ In this scenario, the repository contains multiple content types, including seve
 
 ## Install all modules
 
-### Command
+### Commands
 
 The following command uses the Galaxy name to install the latest version of all modules:
 
@@ -93,6 +93,113 @@ ansible-galaxy install -t module git+https://github.com/atestuseraccount/galaxy-
 - The path to the installed modules is `~/.ansible/content/library/atestuseraccount.galaxy-test-role/elasticsearch_plugin.py`.
 
 - The contents of *~/.ansible/content/library/.galaxy_install_info* contains an entry for the single module, with a version of *1.0.0*
+
+```
+~/.ansible/content/
+    library/
+        .galaxy_install_info
+        elasticsearch_plugin.py
+```
+
+# Install a specific version of all modules
+
+### Commands
+
+The following commands use the Galaxy name to install version *0.0.1* of all modules:
+
+```
+ansible-galaxy install -t module atestuseraccount.galaxy-test-role,0.0.1
+```
+
+```
+ansible-galaxy install -t module atestuseraccount.galaxy-test-role,version=0.0.1
+```
+
+
+The following commands use the SCM+URL convention to install version *0.0.1* of all modules:
+
+```
+ansible-galaxy install -t module git+https://github.com/atestuseraccount/galaxy-test-role.git,0.0.1
+```
+
+```
+ansible-galaxy install -t module git+https://github.com/atestuseraccount/galaxy-test-role.git,version=0.0.1
+```
+
+### Expected Results
+
+- All modules found in the repository tag *0.0.1* are installed, as pictured below.
+
+- The name of the subdirectory containing the installed modules matches the Galaxy name; in this case, *atestuseraccount.galaxy-test-role*
+
+- The path to the installed modules is `~/.ansible/content/library/atestuseraccount.galaxy-test-role`.
+
+- The contents of *~/.ansible/content/library/.galaxy_install_info* contains an entry for each module, and the version of each is set to *0.0.1*
+
+```
+~/.ansible/content/
+    library/
+        .galaxy_install_info
+        database/
+            __init__.py
+            misc/
+                __init__.py
+                elasticsearch_plugin.py
+                kibana_plugin.py
+                redis.py
+                riak.py
+                mongodb/
+                mongodb_parameter.py
+                mongodb_user.py
+            mysql/
+                __init__.py
+                mysql_db.py
+                mysql_replication.py
+                mysql_user.py
+                mysql_variables.py
+            postgresql/
+                __init__.py
+                postgresql_db.py
+                postgresql_ext.py
+                postgresql_lang.py
+                postgresql_privs.py
+                postgresql_schema.py
+                postgresql_user.py
+```
+
+# Install specific version of a single module
+
+### Command
+
+The following commands use the Galaxy name to install version *0.0.1* of the *elasticsearch_plugin.py* module:
+
+```
+ansible-galaxy install -t module atestuseraccount.galaxy-test-role.elasticsearch_plugin.py,0.0.1
+```
+
+```
+ansible-galaxy install -t module atestuseraccount.galaxy-test-role.elasticsearch_plugin.py,version=0.0.1
+```
+
+The following commands use the SCM+URL convention to install version *0.0.1* of the *elasticsearch_plugin.py* module:
+
+```
+ansible-galaxy install -t module git+https://github.com/atestuseraccount/galaxy-test-role.git,name=elasticsearch_plugin.py,0.0.1
+```
+
+```
+ansible-galaxy install -t module git+https://github.com/atestuseraccount/galaxy-test-role.git,name=elasticsearch_plugin.py,version=0.0.1
+```
+
+### Expected Results
+
+- The version of the module found in the repository tag *0.0.1* is installed, as pictured below.
+
+- The name of the subdirectory containing the installed module matches the Galaxy name; in this case, *atestuseraccount.galaxy-test-role*
+
+- The path to the installed modules is `~/.ansible/content/library/atestuseraccount.galaxy-test-role/elasticsearch_plugin.py`.
+
+- The contents of *~/.ansible/content/library/.galaxy_install_info* contains an entry for the single module, with a version of *0.0.1*
 
 ```
 ~/.ansible/content/
