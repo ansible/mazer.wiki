@@ -14,8 +14,6 @@ Examples are based on [geerlingguy/ansible-role-awx](https://github.com/geerling
 
 ## Install the latest version
 
-### Using the Galaxy name
-
 #### Commands
 
 The following uses the Galaxy name to install the latest version of the role:
