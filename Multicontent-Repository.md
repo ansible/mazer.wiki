@@ -31,11 +31,11 @@ ansible-galaxy install -t role git+https://atestuseraccount/galaxy-test-role.git
 
 - All roles from the repository are installed.
 
-- The name of the subdirectory containing each installed role should match the Galaxy server naming convention of *namespace.repository_name.role_name*.
+- The name of the subdirectory containing each installed role matches the Galaxy server naming convention of *namespace.repository_name.role_name*.
 
-- The path to each installed role should be `~/.ansible/content/roles/<role_name>`.
+- The path to each installed role is `~/.ansible/content/roles/<role_name>`.
 
-- The `~/.ansible/content/roles/.galaxy_install_info` should contain an entry for each role, and for each, the version should reflect the latest version found in the repository, which at the time of this writing is *1.0.0*.
+- The `~/.ansible/content/roles/.galaxy_install_info` contains an entry for each role, and for each, the version reflects the latest version found in the repository, which at the time of this writing is *1.0.0*.
 
 ```
 ~/.ansible/content/
@@ -82,11 +82,11 @@ ansible-galaxy install -t role git+https://atestuseraccount/galaxy-test-role.git
 
 - Only a single role, *ansible-test-role-1, is installed.
 
-- The name of the subdirectory containing the installed role should match the Galaxy server naming convention of *namespace.repository_name.role_name*.
+- The name of the subdirectory containing the installed role matches the Galaxy server naming convention of *namespace.repository_name.role_name*.
 
-- The path to the installed role should be `~/.ansible/content/roles/<role_name>`.
+- The path to the installed role is `~/.ansible/content/roles/<role_name>`.
 
-- The `~/.ansible/content/roles/.galaxy_install_info` should contain an entry for the role, and the version should reflect the latest version found in the repository, which at the time of this writing is *1.0.0*.
+- The `~/.ansible/content/roles/.galaxy_install_info` contains an entry for the role, and the version reflects the latest version found in the repository, which at the time of this writing is *1.0.0*.
 
 ```
 ~/.ansible/content/
