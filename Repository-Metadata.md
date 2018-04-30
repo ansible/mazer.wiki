@@ -44,6 +44,8 @@ The Galaxy CLI can consume the metadata directly from `ansible-galaxy.yml`, or f
 
 Dependencies are limited to Ansible content types. This specification does not include Python dependencies, or other non-Ansible content. Such dependencies may be included in future iterations.
 
+Dependencies are specified here for the purposes of the Galaxy import and install processes. In the case of roles, dependent roles will still be specified in the role's metadata file. For roles, use *dependencies* in `ansible-galaxy.yml` to insure any dependent modules, plugins, and other required non-role content types are made known to users on the Galaxy server, and downloaded and installed by the Galaxy CLI.
+
 ## Namespace
 
 When importing content into Galaxy, a provider namespace (e.g., GitHub organization, GitHub username, etc.) is first associated with a Galaxy namespace. Any content imported from repositories found in the provider namespace are automatically associated with the Galaxy namespace.
