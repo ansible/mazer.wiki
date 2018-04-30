@@ -1,6 +1,6 @@
 ## Summary
 
-In this scenario, the repository contains multiple content types, including several modules. Examples are based on [atestuseraccount/galaxy-test-role](https://github.com/atestuseraccount/galaxy-test-role).
+In this scenario, the repository contains multiple content types, including several modules. Examples are based on [atestuseraccount/galaxy-test-role](https://github.com/atestuseraccount/ansible-testing-content).
 
 ### Assumptions
 
@@ -20,13 +20,13 @@ In this scenario, the repository contains multiple content types, including seve
 The following command uses the Galaxy name to install the latest version of all modules:
 
 ```
-ansible-galaxy install -t module atestuseraccount.galaxy-test-role
+ansible-galaxy install -t module atestuseraccount.testing-content
 ```
 
 The following command uses the SCM+URL convention to install the latest version of all modules:
 
 ```
-ansible-galaxy install -t module git+https://github.com/atestuseraccount/galaxy-test-role.git
+ansible-galaxy install -t module git+https://github.com/atestuseraccount/ansible-testing-content.git
 ```
 
 ### Expected Results
@@ -35,7 +35,7 @@ ansible-galaxy install -t module git+https://github.com/atestuseraccount/galaxy-
 
 - The name of the subdirectory containing the installed modules matches the Galaxy name; in this case, *atestuseraccount.galaxy-test-role*
 
-- The path to the installed modules is `~/.ansible/content/library/atestuseraccount.galaxy-test-role`.
+- The path to the installed modules is `~/.ansible/content/library/atestuseraccount.testing-content`.
 
 - The contents of *~/.ansible/content/library/.galaxy_install_info* contains an entry for each module, and the version of each is set to *1.0.0*
 
@@ -77,13 +77,13 @@ ansible-galaxy install -t module git+https://github.com/atestuseraccount/galaxy-
 The following command uses the Galaxy name to install the latest version of a single module:
 
 ```
-ansible-galaxy install -t module atestuseraccount.galaxy-test-role.elasticsearch_plugin.py
+ansible-galaxy install -t module atestuseraccount.testing-content.elasticsearch_plugin.py
 ```
 
 The following command uses the SCM+URL convention to install a specific modules:
 
 ```
-ansible-galaxy install -t module git+https://github.com/atestuseraccount/galaxy-test-role.git,name=elasticsearch_plugin.py
+ansible-galaxy install -t module git+https://github.com/atestuseraccount/ansible-testing-content.git,name=elasticsearch_plugin.py
 ```
 
 ### Expected Results
@@ -92,7 +92,7 @@ ansible-galaxy install -t module git+https://github.com/atestuseraccount/galaxy-
 
 - The name of the subdirectory containing the installed module matches the Galaxy name; in this case, *atestuseraccount.galaxy-test-role*
 
-- The path to the installed modules is `~/.ansible/content/library/atestuseraccount.galaxy-test-role/elasticsearch_plugin.py`.
+- The path to the installed modules is `~/.ansible/content/library/atestuseraccount.testing-content/elasticsearch_plugin.py`.
 
 - The contents of *~/.ansible/content/library/.galaxy_install_info* contains an entry for the single module, with a version of *1.0.0*
 
@@ -121,11 +121,11 @@ ansible-galaxy install -t module atestuseraccount.galaxy-test-role,version=0.0.1
 The following commands use the SCM+URL convention to install version *0.0.1* of all modules:
 
 ```
-ansible-galaxy install -t module git+https://github.com/atestuseraccount/galaxy-test-role.git,0.0.1
+ansible-galaxy install -t module git+https://github.com/atestuseraccount/ansible-testing-content.git,0.0.1
 ```
 
 ```
-ansible-galaxy install -t module git+https://github.com/atestuseraccount/galaxy-test-role.git,version=0.0.1
+ansible-galaxy install -t module git+https://github.com/atestuseraccount/ansible-testing-content.git,version=0.0.1
 ```
 
 ### Expected Results
@@ -134,7 +134,7 @@ ansible-galaxy install -t module git+https://github.com/atestuseraccount/galaxy-
 
 - The name of the subdirectory containing the installed modules matches the Galaxy name; in this case, *atestuseraccount.galaxy-test-role*
 
-- The path to the installed modules is `~/.ansible/content/library/atestuseraccount.galaxy-test-role`.
+- The path to the installed modules is `~/.ansible/content/library/testing-content.galaxy-test-role`.
 
 - The contents of *~/.ansible/content/library/.galaxy_install_info* contains an entry for each module, and the version of each is set to *0.0.1*
 
@@ -176,21 +176,21 @@ ansible-galaxy install -t module git+https://github.com/atestuseraccount/galaxy-
 The following commands use the Galaxy name to install version *0.0.1* of the *elasticsearch_plugin.py* module:
 
 ```
-ansible-galaxy install -t module atestuseraccount.galaxy-test-role.elasticsearch_plugin.py,0.0.1
+ansible-galaxy install -t module atestuseraccount.testing-content.elasticsearch_plugin.py,0.0.1
 ```
 
 ```
-ansible-galaxy install -t module atestuseraccount.galaxy-test-role.elasticsearch_plugin.py,version=0.0.1
+ansible-galaxy install -t module atestuseraccount.testing-content.elasticsearch_plugin.py,version=0.0.1
 ```
 
 The following commands use the SCM+URL convention to install version *0.0.1* of the *elasticsearch_plugin.py* module:
 
 ```
-ansible-galaxy install -t module git+https://github.com/atestuseraccount/galaxy-test-role.git,name=elasticsearch_plugin.py,0.0.1
+ansible-galaxy install -t module git+https://github.com/atestuseraccount/ansible-testing-content.git,name=elasticsearch_plugin.py,0.0.1
 ```
 
 ```
-ansible-galaxy install -t module git+https://github.com/atestuseraccount/galaxy-test-role.git,name=elasticsearch_plugin.py,version=0.0.1
+ansible-galaxy install -t module git+https://github.com/atestuseraccount/ansible-testing-content.git,name=elasticsearch_plugin.py,version=0.0.1
 ```
 
 ### Expected Results
@@ -199,7 +199,7 @@ ansible-galaxy install -t module git+https://github.com/atestuseraccount/galaxy-
 
 - The name of the subdirectory containing the installed module matches the Galaxy name; in this case, *atestuseraccount.galaxy-test-role*
 
-- The path to the installed modules is `~/.ansible/content/library/atestuseraccount.galaxy-test-role/elasticsearch_plugin.py`.
+- The path to the installed modules is `~/.ansible/content/library/elasticsearch_plugin.py`.
 
 - The contents of *~/.ansible/content/library/.galaxy_install_info* contains an entry for the single module, with a version of *0.0.1*
 
