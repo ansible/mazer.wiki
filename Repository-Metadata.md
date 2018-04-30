@@ -19,6 +19,7 @@ If NOT present, content will be imported by doing the following:
 - Look for `meta/main.yml` in the repository root. If present, treat the repository as a traditional Ansible role, importing and indexing only the role.
 - If no `meta/main.yml`, then look for and import content found in each of the following root level directories:
 
+```
     /library
     /roles
     /module_utils
@@ -30,6 +31,7 @@ If NOT present, content will be imported by doing the following:
     /shell_plugins
     /strategy_plugins
     /netconf_plugins
+```
 
 ## Galaxy Install
 
