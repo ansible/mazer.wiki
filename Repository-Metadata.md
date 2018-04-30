@@ -1,6 +1,6 @@
 ## Summary
 
-Traditional Ansible role repositories store metadata in a `meta/main.yml` file, located at the root of the project. This document details a new metadata file, `ansible-galaxy.yml`, that will be used in new, non-traditional repositories containing multiple types of Ansible content.
+Traditional Ansible role repositories store metadata in a `meta/main.yml` file, found in the root of the project. This document details a new metadata file, `ansible-galaxy.yml`, that will be used in new, non-traditional repositories containing multiple types of Ansible content.
 
 The intention of the 'ansible-galaxy.yml' file  is to provide metadata to the Galaxy import process, and the Galaxy CLI *install* command. The metadata includes the types and paths of the content available in the repo, and content-level tags, and dependencies.
 
@@ -34,24 +34,20 @@ If no `meta/main.yml`, then look for and import content found in each of the fol
 
 ## Galaxy Install
 
-We enumerated the refactor of the `ansible-galaxy install` command on Galaxy Issue #245. No need to repeat it here.
-
-What is important to take away from this doc, is that the client can consume the metadata directly from `ansible-galaxy.yml` or from the Galaxy API. In either case, the metadata will determine where a particular piece of content can be found within a repo, and what dependencies, if any,
-are installed for a particular piece of content.
+The Galaxy CLI can consume the metadata directly from `ansible-galaxy.yml`, or from the Galaxy API. In either case, the metadata will determine where a particular piece of content can be found within a repo, and what dependencies, if any, are required to be installed with the content.
 
 ## Sample metadata file
 
 ```
 # ansible-galaxy.yml
 
-meta_version: ‘0.1’  #metadata format version
-repo_name: 
-namespace: 
+meta_version: ‘0.1’             #metadata format version
+namespace: my-galaxy-content    #optional, namespace to use when installing content via SCM+URL
 
 roles:
- - path: playbooks/roles/*
- - path: not_playbooks/roleb/
-    dependencies:
+ - path: foo/roles/*
+ - path: other_foo/roleb/
+   dependencies:
      - src: namespace.repo_name.module_name
        type: module_utils
      - src: ssh://git@github.com/acme/ansible-example.git
@@ -63,16 +59,17 @@ roles:
        type: role
 
 modules:
- - path: playbooks/modules/*
+ - path: foo/modules/*
  - path: modules/module_b
-    tags: 
-    - foo
-    - bar
-    cloud_platforms:
-    - aws
+   tags: 
+     - foo
+     - bar
    dependencies:
      - src: /module_utils
  - path: modules/module_c.py
+   tags: 
+     - foo
+     - bar
    dependencies:
      - src: namespace.repo_name.module_name
        type: module_utils
@@ -85,8 +82,10 @@ modules:
        type: action_plugin
 
 module_utils:
- - path: common/utils -> Content: utils
- - path: common/utils/* -> Content: a, b
+ - path: common/utils/*
+   tags: 
+     - foo
+     - bar
    dependencies:
      - src: namespace.repo_name.module_name
        type: module_utils
@@ -97,32 +96,32 @@ module_utils:
        path: common/utils/*
 
 action_plugins:
-    - path: plugins/action/foo -> Content: utils
-    - path: action_plugins/* -> Content: a, b
-         dependencies:
-        - src: namespace.repo_name.module_name
-           type: module_utils
-        - src: ssh://git@github.com/acme/ansible-example.git
-          type: module_utils
-          version: master
-          scm: git
+  - path: plugins/action/foo -> Content: utils
+  - path: action_plugins/* -> Content: a, b
+    dependencies:
+      - src: namespace.repo_name.module_name
+        type: module_utils
+      - src: ssh://git@github.com/acme/ansible-example.git
+        type: module_utils
+        version: master
+        scm: git
           path: common/utils/*
-    - src: namespace.repo_name.plugin_name
-type: connection_plugin
+      - src: namespace.repo_name.plugin_name
+        type: connection_plugin
 
 filter_plugins:
-    - path: plugins/filter/foo -> Content: utils
-    - path: filter_plugins/* -> Content: a, b
-         dependencies:
-        - src: namespace.repo_name.module_name
-           type: module_utils
-        - src: ssh://git@github.com/acme/ansible-example.git
-          type: module_utils
-          version: master
-          scm: git
-          path: common/utils/*
-    - src: namespace.repo_name.plugin_name
-      type: filter_plugin
-    - src: namespace.repo_name.roleB
-      type: role
+   - path: plugins/filter/foo -> Content: utils
+   - path: filter_plugins/* -> Content: a, b
+     dependencies:
+       - src: namespace.repo_name.module_name
+         type: module_utils
+       - src: ssh://git@github.com/acme/ansible-example.git
+         type: module_utils
+         version: master
+         scm: git
+         path: common/utils/*
+       - src: namespace.repo_name.plugin_name
+         type: filter_plugin
+       - src: namespace.repo_name.roleB
+         type: role
 ```
