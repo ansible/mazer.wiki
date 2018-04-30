@@ -1,3 +1,10 @@
+- [Summary](#summary)
+- [Galaxy Import](#galaxy-import)
+- [Galaxy Install](#galaxy-install)
+- [Dependencies](#dependencies)
+- [Namespace](#namespace)
+- [Sample Metadata File](#sample-metadata-file)
+
 ## Summary
 
 Traditional Ansible role repositories store metadata in a `meta/main.yml` file, found in the root of the project. This document details a new metadata file, `ansible-galaxy.yml`, that will be used in new, non-traditional repositories containing multiple types of Ansible content.
@@ -5,8 +12,6 @@ Traditional Ansible role repositories store metadata in a `meta/main.yml` file, 
 The intention of the 'ansible-galaxy.yml' file  is to provide metadata to the Galaxy import process, and the Galaxy CLI *install* command. The metadata includes the types and paths of the content available in the repo, and content-level tags, and dependencies.
 
 The manifest file is optional. Both the import process and install process will look for `ansible-galaxy.yml` in the root of the repository directory structure. If the file does not exist, both the import and install process will proceed, looking for content in the default paths. 
-
-*NOTE*: Dependencies are limited to Ansible content types. This specification does not include Python dependencies, or other non-Ansible content. Such dependencies may be included in future iterations.
 
 ## Galaxy Import
 
@@ -35,7 +40,26 @@ If NOT present, content will be imported by doing the following:
 
 The Galaxy CLI can consume the metadata directly from `ansible-galaxy.yml`, or from the Galaxy API. In either case, the metadata will determine where a particular piece of content can be found within a repo, and what dependencies, if any, are required to be installed with the content.
 
-## Sample metadata file
+## Dependencies
+
+Dependencies are limited to Ansible content types. This specification does not include Python dependencies, or other non-Ansible content. Such dependencies may be included in future iterations.
+
+## Namespace
+
+When importing content into Galaxy, a provider namespace (e.g., GitHub organization, GitHub username, etc.) is first associated with a Galaxy namespace. Any content imported from repositories found in the provider namespace are automatically associated with the Galaxy namespace.
+
+Once imported into Galaxy, content can be installed using the following Galaxy naming conventions:
+
+- ansible-galaxy install galaxy_namespace.repository_name*
+- ansible-galaxy install -t content-type galaxy_namespace.repository_name.content_name
+
+In both cases above, the namespace of the content is determined by the Galaxy defined namespace, not the SCM namespace or organization.
+
+When installing content directly from an SCM, by specifying the SCM+URL, the Galaxy namespace can be provided in the `ansible-galaxy.yml` metadata file. See the example metadata file below.
+
+If available, the *namespace* attribute from the metadata will be used to namespace content on the local filesystem, as required in the install process. If not available, then the installer will use the SCM namespace (i.e., organization, username, etc.).
+
+## Sample Metadata File
 
 ```
 # ansible-galaxy.yml
