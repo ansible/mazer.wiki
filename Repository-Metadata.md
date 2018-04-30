@@ -30,7 +30,6 @@ If NOT present, content will be imported by doing the following:
   - /shell_plugins
   - /strategy_plugins
   - /netconf_plugins
-```
 
 ## Galaxy Install
 
