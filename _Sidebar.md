@@ -1,6 +1,6 @@
 * [Home](Home)
     * [Repository Metadata](Repository-Metadata)
-    * Install Use Cases
+    * [Install Use Cases](Install-Use-Cases)
         * [Role Naming Conventions](Role-Naming-Conventions)
         * [Roles](Role-Install-Use-Cases)
             * [Traditional Roles](Traditional-Roles)
