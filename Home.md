@@ -2,7 +2,7 @@
 
 ## Table of Contents
 * [Repository Metadata](Repository-Metadata)
-* Install Use Cases
+* [Install Use Cases](Install-Use-Cases)
     * [Role Install](Role-Install-Use-Cases)
        * [Role Naming Conventions](Role-Naming-Conventions)
        * [Traditional Roles](Traditional-Roles)
