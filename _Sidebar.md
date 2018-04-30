@@ -1,6 +1,6 @@
 * [Home](Home)
     * Install Use Cases
-        * [Role Naming](Role-Naming-Convention)
+        * [Role Naming Conventions](Role-Naming-Conventions)
         * [Roles](Role-Install-Use-Cases)
             * [Traditional Roles](Traditional-Roles)
             * [From a Multicontent Repository](From-a-Multicontent-Repository)
