@@ -31,43 +31,24 @@ ansible-galaxy install -t module git+https://github.com/atestuseraccount/ansible
 
 ### Expected Results
 
-- All modules found in the repository tag *1.0.0* are installed, as pictured below.
-
-- The name of the subdirectory containing the installed modules matches the Galaxy name; in this case, *atestuseraccount.galaxy-test-role*
+- All modules found in the repository tag *1.1.0* are installed, as pictured below.
 
 - The path to the installed modules is `~/.ansible/content/library/`.
 
-- The contents of *~/.ansible/content/library/.galaxy_install_info* contains an entry for each module, and the version of each is set to *1.0.0*
+- The contents of *~/.ansible/content/library/.galaxy_install_info* contains an entry for each module, and the version of each is set to *1.1.0*
 
 ```
 ~/.ansible/content/
     library/
         .galaxy_install_info
-        database/
-            __init__.py
-            misc/
-                __init__.py
-                elasticsearch_plugin.py
-                kibana_plugin.py
-                redis.py
-                riak.py
-                mongodb/
-                mongodb_parameter.py
-                mongodb_user.py
-            mysql/
-                __init__.py
-                mysql_db.py
-                mysql_replication.py
-                mysql_user.py
-                mysql_variables.py
-            postgresql/
-                __init__.py
-                postgresql_db.py
-                postgresql_ext.py
-                postgresql_lang.py
-                postgresql_privs.py
-                postgresql_schema.py
-                postgresql_user.py
+        elasticsearch_plugin.py
+        kibana_plugin.py
+        mysql_db.py
+        mysql_replication.py
+        mysql_user.py
+        mysql_variable.py
+        redis.py
+        riak.py
 ```
 
 ## Install a single module
@@ -88,13 +69,11 @@ ansible-galaxy install -t module git+https://github.com/atestuseraccount/ansible
 
 ### Expected Results
 
-- The version of the module found in the repository tag *1.0.0* is installed, as pictured below.
-
-- The name of the subdirectory containing the installed module matches the Galaxy name; in this case, *atestuseraccount.galaxy-test-role*
+- The version of the module found in the repository tag *1.1.0* is installed, as pictured below.
 
 - The path to the installed modules is `~/.ansible/content/library/elasticsearch_plugin.py`.
 
-- The contents of *~/.ansible/content/library/.galaxy_install_info* contains an entry for the single module, with a version of *1.0.0*
+- The contents of *~/.ansible/content/library/.galaxy_install_info* contains an entry for the single module, with a version of *1.1.0*
 
 ```
 ~/.ansible/content/
@@ -132,8 +111,6 @@ ansible-galaxy install -t module git+https://github.com/atestuseraccount/ansible
 
 - All modules found in the repository tag *0.0.1* are installed, as pictured below.
 
-- The name of the subdirectory containing the installed modules matches the Galaxy name; in this case, *atestuseraccount.galaxy-test-role*
-
 - The path to the installed modules is `~/.ansible/content/library/`.
 
 - The contents of *~/.ansible/content/library/.galaxy_install_info* contains an entry for each module, and the version of each is set to *0.0.1*
@@ -142,31 +119,14 @@ ansible-galaxy install -t module git+https://github.com/atestuseraccount/ansible
 ~/.ansible/content/
     library/
         .galaxy_install_info
-        database/
-            __init__.py
-            misc/
-                __init__.py
-                elasticsearch_plugin.py
-                kibana_plugin.py
-                redis.py
-                riak.py
-                mongodb/
-                mongodb_parameter.py
-                mongodb_user.py
-            mysql/
-                __init__.py
-                mysql_db.py
-                mysql_replication.py
-                mysql_user.py
-                mysql_variables.py
-            postgresql/
-                __init__.py
-                postgresql_db.py
-                postgresql_ext.py
-                postgresql_lang.py
-                postgresql_privs.py
-                postgresql_schema.py
-                postgresql_user.py
+        elasticsearch_plugin.py
+        kibana_plugin.py
+        mysql_db.py
+        mysql_replication.py
+        mysql_user.py
+        mysql_variable.py
+        redis.py
+        riak.py
 ```
 
 # Install specific version of a single module
@@ -196,8 +156,6 @@ ansible-galaxy install -t module git+https://github.com/atestuseraccount/ansible
 ### Expected Results
 
 - The version of the module found in the repository tag *0.0.1* is installed, as pictured below.
-
-- The name of the subdirectory containing the installed module matches the Galaxy name; in this case, *atestuseraccount.galaxy-test-role*
 
 - The path to the installed modules is `~/.ansible/content/library/elasticsearch_plugin.py`.
 
