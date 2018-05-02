@@ -68,6 +68,7 @@ If available, the *namespace* attribute from the metadata will be used to namesp
 
 meta_version: ‘0.1’             #metadata format version
 namespace: my-galaxy-content    #optional, namespace to use when installing content via SCM+URL
+license: GLPv3                  #optional, License to surface on the Galaxy server 
 
 roles:
  - path: foo/roles/*
