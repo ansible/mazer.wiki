@@ -36,4 +36,4 @@ The Galaxy CLI *install* command supports versions, allowing the user to specify
 
 When providing a version, provide the semantic version with or without the leading 'v' or 'V'. The client will match this to a tag, download the corresponding archive file from the SCM platform, and install the requested content.
 
-For specific examples of passing version to the *install* command, view the 
+For specific examples of passing version to the *install* command, view [Install Use Cases](Install-Use-Cases)
