@@ -1,6 +1,7 @@
 # Galaxy CLI
 
 ## Table of Contents
+* [Role Metadata](Role-Metadata)
 * [Repository Metadata](Repository-Metadata)
 * [Content Versioning](Content-Versioning)
 * [Install Use Cases](Install-Use-Cases)
