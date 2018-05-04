@@ -1,4 +1,5 @@
 * [Home](Home)
+    * [Role Metadata](Role-Metadata)
     * [Repository Metadata](Repository-Metadata)
     * [Content Versioning](Content-Versioning)
     * [Install Use Cases](Install-Use-Cases)
