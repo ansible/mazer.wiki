@@ -42,21 +42,26 @@ galaxy_info:
   platforms:
   - name: MacOSX
     versions:
-    - 10.11
+      - 10.11
   - name: Fedora
     versions:
-    - all
+      - all
   - name: Ubuntu
     versions:
-    - all
+      - all
+
+  #Optional. Provide a list of Cloud platforms targeted by this role.
+  cloud_platforms:
+    - AWS
+    - Google
 
   # Optional. Categorize this role by providing a list of search tags.
   galaxy_tags:
-  - oc
-  - openshift
-  - container
-  - cluster
-  - minishift
+    - oc
+    - openshift
+    - container
+    - cluster
+    - minishift
 
 dependencies: []
 ```
