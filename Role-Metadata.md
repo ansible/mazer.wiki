@@ -65,3 +65,12 @@ galaxy_info:
 
 dependencies: []
 ```
+## Platforms and Releases
+Where do I find a list of valid platforms and releases?  How do I suggest a missing platform or release?
+
+
+## Cloud Platforms
+Where do I find a list of valid cloud platforms? How do I suggest a missing platform?
+
+## Tags
+How do I see the list of existing tags, and see which ones are popular?
