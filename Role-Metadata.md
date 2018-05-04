@@ -2,17 +2,17 @@ Role metadata is found in `meta/main.yml` at the root of the role directory tree
 
 The *galaxy_info* section is used to pass information about the role to the Galaxy server, when the role is imported into Galaxy. The information contained here does not influence how Ansible will execute the role. Its sole function is to help inform the Galaxy search index.
 
-The *dependencies* section is a list. It can be an empty list, or it can contain a set of dependent roles that will be executed by Ansible, prior to running the role. For more on how roles dependencies are handled and executed by Ansible, plus examples of specifying roles in the *dependencies* section, [view the Roles guide on the Ansible Docs site](https://docs.ansible.com/ansible/devel/user_guide/playbooks_reuse_roles.html#id4). 
+The *dependencies* section is a list. It can be an empty list, or it can contain a set of dependent roles that will be executed by Ansible, prior to running the role. For more on how roles dependencies are handled and executed by Ansible, plus examples of specifying roles in the *dependencies* section, [view the Roles guide at the Ansible Docs site](https://docs.ansible.com/ansible/devel/user_guide/playbooks_reuse_roles.html#id4). 
 
 Below is an example, showing all of the available attributes that can be set by a content creator in *meta/main.yml*
 
 ```
 galaxy_info:
   author: Author Name
-  description: An outstanding role that does magically things to your infrastructure. Run it and see!
+  description: An outstanding role that does magical things to your infrastructure. Run it, and see!
   company: Acme, Co.
 
-  # If the issue tracker for your role is not on github, uncomment the
+  # If the issue tracker for your role is not on GitHub, uncomment the
   # next line and provide a value
   # issue_tracker_url: http://example.com/issue/tracker
 
