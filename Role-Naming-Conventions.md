@@ -7,3 +7,16 @@
     
 - ~~Use *galaxy_info.role_name*, if set in `role_directory_name/meta/main.yml`~~
 - ~~When *galaxy_info.role_name* is not set, then start with the role's directory name , and remove /^ansible-role[-_+.]/, remove /^ansible[-_+.]/, and remove /^role[-_+.]/~~
+
+## From a Galaxy Resource
+
+When installing content from a Galaxy resource, the Galaxy CLI will verify the content exists on the Galaxy server, and install it using the namespace name, repository name, and content name specified on the command line. Consequently, the values specified on the command line will match the values returned by the API. 
+
+Galaxy CLI will not modify the content name. It will also not attempt to remove `ansible-role-`, or `ansible-` from repository name, nor role names.
+
+## From an SCM Resource
+
+When installing content from an SCM+URL resource, the Galaxy CLI will use the SCM namespace, the repository name, and the content name found in the archive. The Galaxy CLI will either parse the URL, or interrogate the contents of the repository archive, to determine the namespace and repository name values. 
+
+It will not attempt to locate the content on the Galaxy server. It will also not attempt to remove 'ansible-role', or ansible-' from the repository name, or from any installed role names.   
+
