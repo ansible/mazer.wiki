@@ -6,6 +6,37 @@ To release a new version of mazer, the steps are:
 2. [Build python packages](#build-python-packages)
 3. [Upload new packages to PyPI](#upload-to-pypi)
 
+## Update README.md, README.rst, and HISTORY.rst
+
+### The README's
+
+README.md is the info shown when viewing the mazer
+github page.
+
+README.rst is used when build python packages. The
+info in README.rst will used in the main project
+description at the PyPI mazer page (https://pypi.org/project/mazer)
+
+HISTORY.rst is a change log that is also used for
+PyPI. It's contents will be appended to the README.rst.
+
+### Update README.md
+
+Update to include examples of new features, etc. 
+This does not need to include to itemized change log
+notes since that should be added to HISTORY.rst
+
+### Update README.rst and HISTORY.rst
+
+To verify the format of the rst is valid, install
+the python package 'readme_renderer'. 
+
+'readme_renderer' will add a 'check' command to
+setup.py. To use:
+
+```
+python setup.py check -r -s
+```
 
 ## Bump the version
 
