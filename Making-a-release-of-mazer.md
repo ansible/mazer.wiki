@@ -6,6 +6,7 @@ To release a new version of mazer, the steps are:
 1. [Update README.md, README.rst, and HISTORY.rst](#update-the-readmes)
 1. [Bump the version](#bump-the-version)
 1. [Build python packages](#build-python-packages)
+1. [Upload new packages to TestPyPI](#upload-to-testpypi)
 1. [Upload new packages to PyPI](#upload-to-pypi)
 
 ## Run The Tests
@@ -81,6 +82,15 @@ python setup.py sdist
 
 ```
 python setup.py bdist_wheel --universal
+```
+## Upload to Test PyPI
+
+### Using twine
+
+Using version 0.1.0 as an example:
+
+```
+twine upload --repository-url https://test.pypi.org/legacy/ --username ansible "dist/mazer-0.1.0.tar.gz" "dist/mazer-0.1.0-py2.py3-none-any.whl"
 ```
 
 ## Upload to PyPI
