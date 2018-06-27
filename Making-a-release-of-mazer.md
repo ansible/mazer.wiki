@@ -2,11 +2,23 @@
 
 To release a new version of mazer, the steps are:
 
+1. [Run The Tests](#run-the-tests)
+1. [Update README.md, README.rst, and HISTORY.rst](#update-the-readmes)
 1. [Bump the version](#bump-the-version)
-2. [Build python packages](#build-python-packages)
-3. [Upload new packages to PyPI](#upload-to-pypi)
+1. [Build python packages](#build-python-packages)
+1. [Upload new packages to PyPI](#upload-to-pypi)
 
-## Update README.md, README.rst, and HISTORY.rst
+## Run The Tests
+
+Use 'tox' to run the tests.
+
+```
+tox
+```
+
+If they fail, stop and fix the bugs.
+
+## Update The READMEs
 
 ### The README's
 
