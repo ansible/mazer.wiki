@@ -8,3 +8,4 @@
             * [Traditional Roles](Traditional-Roles)
             * [From a Multicontent Repository](From-a-Multicontent-Repository)
         * [Modules](Module-Install-Use-Cases)
+    * [Using Namespaced Content With Existing Ansible](Using-namespace-content-with-existing-ansible)
