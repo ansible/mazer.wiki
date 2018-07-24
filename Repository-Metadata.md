@@ -7,6 +7,8 @@
 
 ## Summary
 
+**Note: This is no longer planned**
+
 Traditional Ansible role repositories store metadata in a `meta/main.yml` file, found in the root of the project. This document details a new metadata file, `ansible-galaxy.yml`, that will be used in new, non-traditional repositories containing multiple types of Ansible content.
 
 The intention of the 'ansible-galaxy.yml' file  is to provide metadata to the Galaxy import process, and the Galaxy CLI *install* command. The metadata includes the types and paths of the content available in the repo, and content-level tags, and dependencies.
