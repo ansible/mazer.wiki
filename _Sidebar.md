@@ -1,6 +1,5 @@
 * [Home](Home)
     * [Role Metadata](Role-Metadata)
-    * [Repository Metadata](Repository-Metadata)
     * [Content Versioning](Content-Versioning)
     * [Install Use Cases](Install-Use-Cases)
         * [Role Naming Conventions](Role-Naming-Conventions)
@@ -9,3 +8,5 @@
             * [From a Multicontent Repository](From-a-Multicontent-Repository)
         * [Modules](Module-Install-Use-Cases)
     * [Using Namespaced Content With Existing Ansible](Using-namespace-content-with-existing-ansible)
+* [Deprecated](Deprecated)
+    * [Repository Metadata](Repository-Metadata)
