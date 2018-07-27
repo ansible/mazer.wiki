@@ -60,15 +60,49 @@ and to create a git tag for the new version.
 See https://github.com/peritus/bumpversion for
 bumpversion documentation.
 
-If current version is '0.1.0',
-use 'bumpversion patch' or 'make dev/bumpversion-patch' to:
+If current version is '0.1.0', and the changes since
+'0.1.0' are 'patch' level changes, to bump the version to '0.1.1':
 
-- Replace ansible_galaxy*/__init__.py __version__ value with '0.1.1'
+```
+bumpversion patch
+```
+or 
+```
+make dev/bumpversion-patch
+```
+will do the following:
+
+- Replace the '\_\_version\_\_' value in 'ansible_galaxy/\_\_init\_\_.py' with '0.1.1'
 - Replace setup.py 'version' value with '0.1.1'
 - Replace setup.cfg 'version' value with '0.1.1'
 - commit those changes with the message
   "Bump version: 0.1.0 → 0.1.1"
 - git tag as 'v0.1.1'
+
+The valid options for 'bumpversion' and the corresponding make targets
+
+bumpversion arg | example | make target
+----------------|---------|--------------
+**major** | _the '**X**' in '**X**.Y.Z'_ | `make dev/bumpversion-major`
+**minor** | _the '**Y**' in 'X.**Y**.Z'_ | `make dev/bumpversion-minor`
+**patch** | _the '**Z**' in 'X.Y.**Z**'_ | `make dev/bumpversion-patch`
+
+
+## Push the changes included new tags to github
+
+For an example where the version was bumped to '1.2.3' and the tag created by
+bumpversion is 'v1.2.3':
+
+To push the files 'bumpversion' updated and committed:
+
+``` 
+git push origin devel
+```
+Then to push the new tag:
+
+```
+git push origin v1.2.3
+```
 
 ## Build python packages
 
