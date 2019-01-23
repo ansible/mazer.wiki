@@ -2,12 +2,39 @@
 
 To release a new version of mazer, the steps are:
 
+1. [Update SPDX data](#update-SPDX-data)
+1. [Commit any SPDX data updates to git](#Commit-any-SPDX-data-updates-to-git)
 1. [Run The Tests](#run-the-tests)
 1. [Update README.md, README.rst, and HISTORY.rst](#update-the-readmes)
 1. [Bump the version](#bump-the-version)
 1. [Build python packages](#build-python-packages)
 1. [Upload new packages to TestPyPI](#upload-to-testpypi)
 1. [Upload new packages to PyPI](#upload-to-pypi)
+
+## Update SPDX data
+
+Mazer includes data about SPDX compatible licenses. To update it's bundle data
+to the latest version:
+
+```
+make dev/spdx-update
+```
+
+This fetches the data from https://github.com/spdx/license-list-data and creates a
+condensed version of it. This should modify data/spdx_licenses.json and 
+ansible_galaxy/data/spdx_licenses.json files.
+
+`make dev/spdx-update` does not commit the new data into git, that is the next step.
+
+## Commit any SPDX data updates to git
+
+Commit the new data to git:
+
+```
+git commit data/spdx_licenses.json ansible_galaxy/data/spdx_licenses.json
+```
+
+The changes will be pushed to github when pushing the tagged release as described below.
 
 ## Run The Tests
 
@@ -50,6 +77,8 @@ setup.py. To use:
 ```
 python setup.py check -r -s
 ```
+
+Commit any changes to git.
 
 ## Bump the version
 
