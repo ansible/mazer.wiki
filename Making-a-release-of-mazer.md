@@ -5,7 +5,7 @@ To release a new version of mazer, the steps are:
 1. [Update SPDX data](#update-SPDX-data)
 1. [Commit any SPDX data updates to git](#Commit-any-SPDX-data-updates-to-git)
 1. [Run The Tests](#run-the-tests)
-1. [Update README.md, README.rst, and HISTORY.rst](#update-the-readmes)
+1. [Update README.md, README.rst, and CHANGELOG.rst](#update-the-readmes)
 1. [Bump the version](#bump-the-version)
 1. [Build python packages](#build-python-packages)
 1. [Upload new packages to TestPyPI](#upload-to-testpypi)
@@ -57,16 +57,16 @@ README.rst is used when build python packages. The
 info in README.rst will used in the main project
 description at the PyPI mazer page (https://pypi.org/project/mazer)
 
-HISTORY.rst is a change log that is also used for
+CHANGELOG.rst is a change log that is also used for
 PyPI. It's contents will be appended to the README.rst.
 
 ### Update README.md
 
 Update to include examples of new features, etc. 
 This does not need to include to itemized change log
-notes since that should be added to HISTORY.rst
+notes since that should be added to CHANGELOG.rst
 
-### Update README.rst and HISTORY.rst
+### Update README.rst and CHANGELOG.rst
 
 To verify the format of the rst is valid, install
 the python package 'readme_renderer'. 
